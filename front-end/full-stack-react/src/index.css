@@ -1,0 +1,715 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container-land {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50% , -50%);
+}
+.container-land h3 {
+  text-align: center;
+  font-size: 4rem;
+  color: #0056b3;
+}
+.container-land .buttons {
+  margin-top: 4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10rem;
+}
+.container-land .buttons button {
+  border: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.5rem;
+  color: #113F67;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.container-land .buttons button:hover {
+  background-color: black;
+  color: white;
+}
+.form-1 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50% , -50%);
+  background-color: white;
+  padding: 2rem;
+  border-radius: 0.4rem;
+}
+.form-1 h3 {
+  text-align: center;
+  margin: 1.5rem;
+  font-size: 1.4rem;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: #34699A;
+}
+.form-1 input {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  transition: 0.3s;
+  border: 0.1rem solid #FDF5AA;
+  border-radius: 0.3rem;
+  padding: 0.4rem 0.9rem;
+}
+.form-1 input:focus {
+  outline: none;
+}
+.form-1 input::placeholder {
+  color: #34699A;
+}
+.form-1 input[type="submit"] {
+  display: flex;
+  margin: auto;
+  margin-top: 3rem;
+  cursor: pointer;
+  background-color: white;
+  color: #34699A;
+}
+.form-1 button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: white;
+  color: #34699A;
+  border: 1px solid #FDF5AA;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 3.5rem;
+}
+/*------------------------------------ seconda pagina */
+.form-2 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50% , -50%);
+  background-color: white;
+  padding: 1rem 2rem;
+  border-radius: 0.4rem;
+  display: flex;
+  flex-direction: column;
+}
+.form-2 h3 {
+  text-align: center;
+  margin: 1.5rem;
+  font-size: 1.4rem;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: #34699A;
+}
+.form-2 input {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  transition: 0.3s;
+  border: 0.1rem solid #FDF5AA;
+  border-radius: 0.3rem;
+  padding: 0.4rem 0.9rem;
+}
+.form-2 input:focus {
+  outline: none;
+}
+.form-2 input::placeholder {
+  color: #34699A;
+}
+.form-2 input[type="submit"] {
+  display: flex;
+  margin: auto;
+  margin-top: 3rem;
+  cursor: pointer;
+  background-color: white;
+  color: #34699A;
+}
+.form-2 button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: white;
+  color: #34699A;
+  border: 1px solid #FDF5AA;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: auto;
+  margin-left: auto;
+}
+.form-2 .password-section {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.form-2 .password-section label {
+  margin-left: 0.3rem;
+}
+.form-2 .password-section input {
+  margin-top: 1.1rem;
+  border: 1px solid #34699A;
+}
+.form-2 .succ-par {
+  color: green;
+}
+
+/*--------------------------------------------*/
+.form-1 .password-section {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.form-1 .password-section label {
+  margin-left: 0.3rem;
+}
+.form-1 .password-section input {
+  margin-top: 1.1rem;
+  border: 1px solid #34699A;
+}
+.form-1 .err-par {
+  color: red;
+  margin: 1rem;
+  text-align: center;
+}
+.form-2 .err-par {
+  color: red;
+  margin: 1rem;
+}
+.form-2 .er-par {
+  color: red;
+  text-align: center;
+  margin: 1rem;
+}
+.form-2 .err-em {
+  color: red;
+  margin: 1rem;
+}
+.form-1 .glo-err {
+  color: rgb(19, 6, 6);
+  margin-top: 2rem;
+  text-align: center;
+}
+.form-1 .con-par {
+  color: green;
+}
+.form-1 .cre-err {
+  color: red;
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 1.1rem;
+}
+.dashboard .header {
+  display: flex;
+  justify-content: center;
+  margin: 2rem;
+  gap: 2rem;
+}
+.dashboard .header .tit-dash {
+  color: white;
+}
+.dashboard button {
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.8rem;
+}
+.dashboard .back {
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.8rem;
+  display: flex;
+  margin: auto;
+  margin-bottom: 1.8rem;
+}
+.dashboard {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  min-height: 100vh;
+}
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.tit-dash {
+  font-size: 2rem;
+  color: #333;
+}
+.inf-user {
+  max-width: 300px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+.inf-user p {
+  margin: 10px 0;
+  font-size: 1rem;
+  color: #444;
+}
+.inf-user button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:  0.3s ease;
+}
+.inf-user button:hover {
+  background: #0056b3;
+}
+.dashboard nav a {
+  text-decoration: none;
+  color: #007bff;
+  cursor: pointer;
+}
+.dashboard .cards {
+  margin-top: 4rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 1rem;
+}
+.dashboard .cards .card {
+  background-color: #FDF5AA;
+  padding: 1rem 2rem;
+  border-radius: 0.7rem;
+}
+.dashboard .cards .card h3 {
+  color:#0056b3;
+  margin-bottom: 0.9rem;
+  font-size: 1.5rem;
+}
+.dashboard .cards .card p {
+  margin-bottom: 0.5rem;
+}
+.dashboard .cards .card button {
+  display: flex;
+  margin: auto;
+  margin-top: 2rem;
+  color: black;
+  cursor: pointer;
+}
+.form-prenotazioni {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50% , -50%);
+  background-color: #FDF5AA;
+  padding: 2rem;
+  min-height: 15rem;
+  border-radius: 0.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 2rem;
+}
+.form-prenotazioni h2 {
+  color: #0056b3;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+.form-prenotazioni input[type='time'] {
+  padding: 0.4rem 0.9rem;
+  margin-left: 1rem;
+  outline: none;
+  border: none;
+  border-radius: 0.2rem;
+}
+.form-prenotazioni input[type='text'] {
+  height: 2rem;
+  margin-left: 1rem;
+  outline: none;
+  border: none;
+  border-radius: 0.2rem;
+  padding: 0 0.9rem;
+}
+.form-prenotazioni input[type='number'] {
+  height: 2rem;
+  margin-left: 1rem;
+  outline: none;
+  border: none;
+  border-radius: 0.2rem;
+  padding: 0 0.9rem;
+}
+.form-prenotazioni input[type='submit'] {
+  margin-left: 1rem;
+  height: 2rem;
+  border: none;
+  padding: 0.3rem 0.9rem;
+  border-radius: 0.2rem;
+}
+@media (max-width: 767px) {
+  .form-prenotazioni {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .form-prenotazioni input[type='time'] {
+    margin-left: 1rem;
+  }
+}
+.form-prenotazioni .err-par {
+  color: red;
+}
+.form-prenotazioni .succ-par {
+  color: green;
+}
+.form-prenotazioni .err-par ,
+.form-prenotazioni .succ-par {
+  text-align: center;
+  font-size: 1.3rem;
+}
+.form-prenotazioni input[type='date'] {
+  height: 2rem;
+  margin-left: 1rem;
+  outline: none;
+  border: none;
+  border-radius: 0.2rem;
+  padding: 0 0.9rem;
+}
+.container .messaggi {
+  text-align: center;
+  margin: 4rem;
+  margin-top: 5rem;
+}
+.container .messaggi .caricaPre ,
+.container .messaggi .messPre ,
+.container .messaggi .errPre {
+  font-size: 1.7rem;
+  font-weight: normal;
+}
+.container .messaggi .caricaPre {
+  color: black;
+}
+.container .messaggi .messPre {
+  color: green;
+}
+.container .messaggi .errPre {
+  color: red;
+}
+.lista-prenotazioni {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.4rem;
+  padding: 20px;
+  margin-bottom: 2rem;
+  min-width: 1000px;
+}
+.lista-prenotazioni .card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 30px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  max-width: 19rem;
+}
+.lista-prenotazioni .card h3 {
+  text-align: center;
+  line-height: 1.4;
+}
+.lista-prenotazioni .card p {
+  line-height: 1.7;
+}
+.lista-prenotazioni .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+.lista-prenotazioni .card h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+.lista-prenotazioni .card p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+.form-prenotazioni .globErr {
+  text-align: center;
+  font-size: 1.2rem;
+}
+.form-prenotazioni button {
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: auto;
+  text-align: center;
+  border-radius: 0.5rem;
+  border: 1px solid #fff;
+  text-align: center;
+}
+.lista-prenotazioni .succ-mess ,
+.lista-prenotazioni .err-mess {
+  text-align: center;
+  font-size: 2.5rem;
+}
+.lista-prenotazioni .err-mess {
+  color: red;
+}
+.lista-prenotazioni .succ-mess {
+  color: green;
+}
+.lista-prenotazioni .container {
+  margin-top: 3rem;
+  display: flex;
+  gap: 1.5rem;
+}
+.lista-prenotazioni .container div {
+  background-color: #FDF5AA;
+  padding: 1rem 2rem;
+  border-radius: 0.7rem;
+}
+.lista-prenotazioni .container div h4 {
+  text-align: center;
+  font-size: 2rem;
+  color: #0056b3;
+  margin: 0.5rem;
+}
+.lista-prenotazioni .container div p {
+  line-height: 1.6;
+  text-align: left;
+  margin-left: 1.5rem;
+}
+.lista-prenotazioni .container div .buttons {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.3rem;
+}
+.lista-prenotazioni .container div .buttons button {
+  padding: 0.3rem 0.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid #fff;
+  cursor: pointer;
+}
+.lista-prenotazioni .container {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+.form-modifica .err-par {
+  color: red;
+  font-size: 2.5rem;
+  text-align: center;
+}
+.form-modifica .container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50% , -50%);
+  background-color: #FDF5AA;
+  padding: 2rem;
+  min-height: 15rem;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 2rem;
+}
+.form-modifica .container h3 {
+  font-size: 1.9rem;
+  color: #113F67;
+  margin: 0.7rem;
+}
+.form-modifica .container .cari-par {
+  margin: 1.7rem;
+  font-size: 1.3rem;
+  text-align: center;
+}
+.form-modifica .container input[type='time'] {
+  padding: 0.4rem 0.9rem;
+  margin-left: 1rem;
+  outline: none;
+  border: none;
+  border-radius: 0.2rem;
+}
+.form-modifica .container input[type='text'] {
+  height: 2rem;
+  margin-left: 1rem;
+  outline: none;
+  border: none;
+  border-radius: 0.2rem;
+  padding: 0 0.9rem;
+}
+.form-modifica .container input[type='number'] {
+  height: 2rem;
+  margin-left: 1rem;
+  outline: none;
+  border: none;
+  border-radius: 0.2rem;
+  padding: 0 0.9rem;
+}
+.form-modifica .container input[type='date'] {
+  height: 2rem;
+  margin-left: 1rem;
+  outline: none;
+  border: none;
+  border-radius: 0.2rem;
+  padding: 0 0.9rem;
+}
+.form-modifica .container input[type='submit'] {
+  margin-left: 1rem;
+  height: 2rem;
+  border: none;
+  padding: 0.3rem 0.9rem;
+  border-radius: 0.2rem;
+}
+.form-modifica .container .glob-err {
+  text-align: center;
+  font-size: 1.2rem;
+  color: black;
+}
+.container .succ-par ,
+.container .err-par {
+  text-align: center;
+  font-size: 1.6rem;
+  margin: 1.4rem;
+
+}
+.container .succ-par {
+  color: green;
+}
+.container .err-par {
+  color: red;
+}
+.form-modifica .container button {
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: auto;
+  text-align: center;
+  border-radius: 0.5rem;
+  border: 1px solid #fff;
+  text-align: center;
+}
+.sM {
+  color: green;
+  font-size: 1.4rem;
+}
+.eM {
+  color: red;
+  font-size: 1.4rem;
+}
+.sM ,
+.eM {
+  text-align: center;
+  margin: 2.5rem;
+  font-size: 1.7rem;
+}
+.ind {
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: auto;
+  text-align: center;
+  border-radius: 0.5rem;
+  border: 1px solid #fff;
+  text-align: center;
+}
+.tit-pop {
+  text-align: center;
+  margin: 1.5rem;
+  font-size: 1.7rem;
+  color: #113F67;
+}
+.buttons-pop {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 5rem;
+  width: 15rem;
+  margin-left: auto;
+  margin-right: auto;
+  gap: 1.5rem;
+}
+.lista-prenotazioni button {
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: auto;
+  text-align: center;
+  border-radius: 0.5rem;
+  border: 1px solid #fff;
+  text-align: center;
+  margin-top: 2rem;
+}
+.lista-prenotazioni .main {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5rem;
+}
+.lista-prenotazioni .main .search-bar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.8rem;
+}
+.lista-prenotazioni .main .search-bar .select {
+  width: 14rem;
+  margin: auto;
+}
+.search-bar .er-par {
+  text-align: center;
+  color: black;
+  margin: 1rem 0 0.5rem 0;
+  font-size: 1.1rem;
+}
+.search-bar button {
+  cursor: pointer;
+}
+.container-filtri .listaPrenotazioni .titolo {
+  text-align: center;
+  margin: 2rem;
+  font-size: 2.2rem;
+  color: #113F67;
+}
+.container-filtri .listaPrenotazioni .cards {
+  margin-top: 4rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 1rem;
+}
+.container-filtri .listaPrenotazioni .cards .card {
+  background-color: #FDF5AA;
+  padding: 1rem 2rem;
+  border-radius: 0.7rem;
+}
+.container-filtri .listaPrenotazioni .cards .card h3 {
+  color:#0056b3;
+  margin-bottom: 0.9rem;
+  font-size: 1.5rem;
+}
+.container-filtri .listaPrenotazioni .cards .card p {
+  margin-bottom: 0.5rem;
+}
+.container-filtri button {
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: auto;
+  text-align: center;
+  border-radius: 0.5rem;
+  border: 1px solid #fff;
+  text-align: center;
+  margin-top: 3.5rem;
+}
+.container-filtri .err-par {
+  text-align: center;
+  color: red;
+  margin: 2rem;
+  font-size: 1.7rem;
+}
